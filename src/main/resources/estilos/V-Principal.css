@@ -1,0 +1,30 @@
+
+#gpRejillaAbecedario .label {
+    -fx-background-color: #3F4752;
+    -fx-text-fill: #FFFFFF;
+    -fx-opacity: 0.9;
+}
+
+#gpRejillaAbecedario .label:hover {
+    -fx-background-color: #5E6A7B;
+    -fx-text-fill: #FFFFFF;
+    -fx-opacity: 0.9;
+}
+
+#gpRejillaAbecedario #lbEnter:hover {
+    -fx-background-color: #9623B2;
+}
+
+#gpRejillaAbecedario #lbBorrar:hover {
+    -fx-background-color: #9623B2;
+}
+
+#gpRejillaAbecedario #lbOpciones:hover {
+    -fx-background-color: #9623B2;
+}
+
+/*
+Oscuro palabra usada no correcta  #222222
+Verde está y en posición correcta #43A047
+Amarillo está pero no en posición #E4A81D
+*/
